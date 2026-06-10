@@ -1,0 +1,3 @@
+repository "raycast 2026-05-20_15-39-42/raycast@4674196783787@cloud"
+  path "/"
+    smartbranch "/main"
